@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node
+node_modules/
+
+# Build output
+lib/
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# ESLint
+.eslintcache
+
+# oclif
+oclif.manifest.json
+
+# npm
+*.log
+
+.wireit
+npm-shrinkwrap.json
+oclif.lock

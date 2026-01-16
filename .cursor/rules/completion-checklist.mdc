@@ -1,0 +1,35 @@
+---
+description: Completion checklist to verify before finishing any task
+globs: 
+alwaysApply: true
+---
+
+# Completion Checklist
+
+Before completing any task or stopping execution, verify the following:
+
+## Code Changes
+- [ ] Code compiles without errors (`npm run compile`)
+- [ ] No new linter errors introduced
+- [ ] Changes follow existing code style and patterns
+
+## Testing
+- [ ] Unit tests pass (`npm test` or `npm run test:only`)
+- [ ] New functionality has corresponding tests
+- [ ] Edge cases are covered
+
+## Plugin Functionality
+- [ ] Plugin links successfully (`sf plugins link .`)
+- [ ] Command help displays correctly (`sf evo deploy --help`)
+- [ ] Dry-run mode works (`sf evo deploy --dry-run ...`)
+
+## Documentation
+- [ ] README updated if new features added
+- [ ] Code comments for complex logic
+- [ ] Messages file updated for new user-facing text
+
+## Before Marking Complete
+1. Run `npm run compile` to ensure build succeeds
+2. Run `sf evo deploy --help` to verify plugin works
+3. If tests exist for the changed code, run them
+4. Confirm the user's original request is fully addressed

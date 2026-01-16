@@ -1,0 +1,9 @@
+{
+  "extends": "@salesforce/dev-config/tsconfig-test",
+  "compilerOptions": {
+    "rootDir": "..",
+    "noEmit": true
+  },
+  "include": ["./**/*.ts", "../src/**/*.ts"],
+  "references": [{ "path": ".." }]
+}

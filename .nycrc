@@ -1,0 +1,9 @@
+{
+  "check-coverage": false,
+  "lines": 50,
+  "statements": 50,
+  "functions": 50,
+  "branches": 50,
+  "reporter": ["lcov", "text"],
+  "exclude": ["test/**", "lib/**"]
+}
